@@ -1,0 +1,10 @@
+[Quick Entry](./Home.md)
+
+- [Team](./01-team/README.md)
+- [Onboarding](./02-onboarding/REAMD.md)
+- [Development Process](./03-development-process/README.md)
+- [Project Architecture](./04-architecure/README.md)
+- [Architecture Design Records](./05-design-docs/README.md)
+- [Code Review Process](./06-code-review-process/README.md)
+- [Delivery Metrics](./07-delivery-metrics/README.md)
+- [Release and Deployment](./08-release-and-deployment/README.md)

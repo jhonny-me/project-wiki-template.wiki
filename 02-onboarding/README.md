@@ -10,5 +10,6 @@ Onboarding resources:
 | [Tools](./02-tools.md) | Tools you will need to install on your machine |
 | [Development Machine Setup](./03-development-machine-setup.md) | Development machine setup for this project |
 | [Accounts](./04-accounts.md) | Accounts you will need access to |
-
+| [Project Introduction](./05-project-intro.md) | A quick introcution of the project background |
+| [Get Started](./06-get-started.md) | How to get the project working in development mode |
 
