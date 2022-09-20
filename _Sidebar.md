@@ -1,6 +1,6 @@
 [Quick Entry](./Home)
 
-- [Team](./team)
+- [Team](./01-team)
 - [Onboarding](./02-onboarding/README)
 - [Development Process](./03-development-process/README)
 - [Project Architecture](./04-architecure/README)
