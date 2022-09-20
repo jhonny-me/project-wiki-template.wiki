@@ -11,5 +11,4 @@ Onboarding resources:
 | [Development Machine Setup](./onboarding-development-machine-setup) | Development machine setup for this project |
 | [Accounts](./onboarding-accounts) | Accounts you will need access to |
 | [Project Introduction](./onboarding-project-intro) | A quick introcution of the project background |
-| [Get Started](./onboarding-get-started) | How to get the project working in development mode |
 
