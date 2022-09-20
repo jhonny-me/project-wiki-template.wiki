@@ -7,7 +7,7 @@ The structure of the repository is as shown below:
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
 | [Team](./team.md)                                     | Documents related to team structure                          |
-| [Onboarding](./02-onboarding/README)                         | Documents related to new developer onboarding                |
+| [Onboarding](./onboarding)                         | Documents related to new developer onboarding                |
 | [Development Process](./03-development-process/README)       | Documents related to software development process            |
 | [Architecture](./04-architecture/README)                     | Documents related to software architecture                   |
 | [Design Docs](./05-design-docs/README)                       | Documents related to engineering design documents            |
