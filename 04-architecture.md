@@ -4,7 +4,7 @@ We plan to build the application using [Architecture] style.
 
 ## Architecture Diagram
 
-![](architecture.png)
+![](./resources/architecture.png)
 
 > We recommend building architecture using [Draw.io](https://app.diagrams.net/). Draw.io also has a desktop application.
 
