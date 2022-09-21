@@ -6,7 +6,7 @@ We plan to build the application using [Architecture] style.
 
 ![](./resources/architecture.png)
 
-> We recommend building architecture using [Draw.io](https://app.diagrams.net/). Draw.io also has a desktop application.
+> We recommend building architecture using [LucidChart](https://www.lucidchart.com/pages/).
 
 You can also document your architecture using [C4Model](https://c4model.com/).  We recommend C1(System Context) and C2(Container) diagrams.
 
