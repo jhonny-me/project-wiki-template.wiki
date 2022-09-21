@@ -2,6 +2,10 @@
 
 The application is developed using modified Feature model. Developers cannot commit to **master** branch.  All features are developed in feature branches. A feature can then be merged into master using Pull/merge request.
 
+<img src="https://nvie.com/img/git-model@2x.png" width=400px>
+
+> ref: https://nvie.com/posts/a-successful-git-branching-model/
+
 All branches must be named using the following conventions :
  - `feature/issue-{number}` : use for application new features 
  - `bugfix/issue-{number}` : use for fixing application bugs / issues 
@@ -11,8 +15,8 @@ All branches must be named using the following conventions :
  - bugfix/issue-15469
 
  Developers should follow the following steps :
-  - Updated the `master` : `git pull origin master`
-  - create feature branch : `git chekout -b feature/issue-15469`
+  - Updated the `develop` : `git pull origin develop`
+  - create feature branch : `git checkout -b feature/issue-15469`
   - Develop the specified requirements
   - commit and Push the code
   - Raise a Pull request when the code meets **[Checklist](./03-development-process#pr-checklist)**
