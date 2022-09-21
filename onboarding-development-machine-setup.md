@@ -1,6 +1,6 @@
 # Development Environment
 
-All developers should have [tools](./01-tools) mentioned here installed on their machine.
+All developers should have [tools](./onboarding-tools) mentioned here installed on their machine.
 
 ## Git command-line configuration
 
@@ -34,7 +34,3 @@ To build the application please run following command.
 ```
 [BUILD CMD]
 ```
-
-## Docker setup
-
-Follow the steps mentioned below to run the application in Docker.
