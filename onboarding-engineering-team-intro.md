@@ -2,11 +2,11 @@
 
 ## Work Hours
 
-Team work from [X] to [Y] in [Timezone].
+Team work from 09:00 to 18:00 in China Standard Time.
 
 ## Communication
 
-Team using [Tool] for communication. We are available on [Channel].
+Team using Slack for communication. We are available on [Channel].
 
 ## Important Meetings
 
